@@ -5,6 +5,7 @@ Writes the exact recipe text to <MAKEFUN_OUTPUT_DIR>/entry.txt
 no randomness, no file reads.
 """
 
+# Verified: entry.txt is 978 chars (SHA256 c6a67cb2...46c1), gate 1-1000.
 import os
 
 RECIPE = (
